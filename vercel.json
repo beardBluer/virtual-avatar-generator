@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "name": "virtual-avatar-generator",
+  "builds": [
+    {
+      "src": "index.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "styles.css",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "script-cogview.js",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/index.html"
+    },
+    {
+      "src": "/styles.css",
+      "dest": "/styles.css"
+    },
+    {
+      "src": "/script-cogview.js",
+      "dest": "/script-cogview.js"
+    }
+  ]
+}
